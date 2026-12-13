@@ -21,6 +21,7 @@ FALSE_POS_SYLLABIC = {
     "alike",
     "alone",
     "amen",
+    "ami",  # friend
     "amo",  # love in spanish, ammo in english
     "amuse",
     "an",
@@ -34,6 +35,7 @@ FALSE_POS_SYLLABIC = {
     "asasinate",
     "asinine",
     "asume",
+    "ata",
     "ate",
     "atone",
     "awa",
@@ -58,6 +60,7 @@ FALSE_POS_SYLLABIC = {
     "emo",
     "emoji",
     "emote",
+    "eso",
     "i",
     "iluminate",
     "ime",  # "in my experience"
@@ -79,6 +82,9 @@ FALSE_POS_SYLLABIC = {
     "jajaja",
     "jajajaja",
     "jajajajaja",
+    "jajajajajaja",
+    "jajajajajajaja",
+    "jajajajajajajaja",
     "japan",
     "japanese",
     "japon",
@@ -112,6 +118,7 @@ FALSE_POS_SYLLABIC = {
     "make",
     "male",
     "man",
+    "mano",
     "manipulate",
     "mate",
     "me",
@@ -135,6 +142,7 @@ FALSE_POS_SYLLABIC = {
     "mon",
     "mono",
     "muse",
+    "naja",
     "name",
     "nani",  # romanization of japanese "what"
     "ne",  # no in some languages
@@ -160,6 +168,7 @@ FALSE_POS_SYLLABIC = {
     "one",
     "online",
     "onto",
+    "ope",  # oops equivalent
     "oposite",
     "owo",  # emoticon
     "pale",
